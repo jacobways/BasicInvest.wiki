@@ -3,3 +3,5 @@
 - 기획
   - [서비스 기능](https://github.com/jacobways/IntensiveProject/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B8%B0%EB%8A%A5)
   - [Requirements](https://github.com/jacobways/IntensiveProject/wiki/Requirements)
+  - [Wireframe](https://github.com/jacobways/IntensiveProject/wiki/Wireframe)
+  - [UI Design](https://github.com/jacobways/IntensiveProject/wiki/UI-Design)
