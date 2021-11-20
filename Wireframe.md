@@ -10,16 +10,16 @@
 ![](https://user-images.githubusercontent.com/80403988/142734155-a3ed0e2a-8c5b-4073-ab4a-856b7e3b4664.png)
 
 ### 투자 가이드 페이지
-![](https://user-images.githubusercontent.com/80403988/142734158-bc87f0a3-01e2-4d39-a360-d55d4660d1aa.png)
+![](https://user-images.githubusercontent.com/80403988/142734155-a3ed0e2a-8c5b-4073-ab4a-856b7e3b4664.png)
 
 ### 회원가입 페이지
-![](https://user-images.githubusercontent.com/80403988/142734161-8d1f0d46-830f-4820-8b46-4f8fe0231120.png)
+![](https://user-images.githubusercontent.com/80403988/142734158-bc87f0a3-01e2-4d39-a360-d55d4660d1aa.png)
 
 ### 로그인 페이지
-![](https://user-images.githubusercontent.com/80403988/142734164-2dd9f57f-725c-457c-be75-1374dacb3944.png)
+![](https://user-images.githubusercontent.com/80403988/142734161-8d1f0d46-830f-4820-8b46-4f8fe0231120.png)
 
 ### 마이페이지
-![]()
+![](https://user-images.githubusercontent.com/80403988/142734164-2dd9f57f-725c-457c-be75-1374dacb3944.png)
 
 ### 종목정보 페이지
 ![]()
