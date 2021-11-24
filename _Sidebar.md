@@ -5,3 +5,7 @@
   - [Requirements](https://github.com/jacobways/IntensiveProject/wiki/Requirements)
   - [Wireframe](https://github.com/jacobways/IntensiveProject/wiki/Wireframe)
   - [UI Design](https://github.com/jacobways/IntensiveProject/wiki/UI-Design)
+  - [DB 스키마](https://github.com/jacobways/IntensiveProject/wiki/DB-%EC%8A%A4%ED%82%A4%EB%A7%88)
+
+
+
