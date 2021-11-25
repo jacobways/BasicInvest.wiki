@@ -6,6 +6,4 @@
   - [Wireframe](https://github.com/jacobways/IntensiveProject/wiki/Wireframe)
   - [UI Design](https://github.com/jacobways/IntensiveProject/wiki/UI-Design)
   - [DB 스키마](https://github.com/jacobways/IntensiveProject/wiki/DB-%EC%8A%A4%ED%82%A4%EB%A7%88)
-
-
-
+  - [API 문서](https://github.com/jacobways/IntensiveProject/wiki/API-%EB%AC%B8%EC%84%9C)
