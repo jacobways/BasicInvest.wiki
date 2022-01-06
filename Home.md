@@ -6,6 +6,8 @@
 
 이를 바탕으로 투자 의견을 제공합니다.
 
+배포 링크 : https://dazzling-ardinghelli-71d8ff.netlify.app
+
 ***
 
 ## 주요 기능
